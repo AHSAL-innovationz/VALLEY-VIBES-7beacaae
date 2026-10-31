@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root { --ink: #10131a; --muted: #9ba5b5; --panel: #171c26; --line: #2a3342; --cream: #f4f0e7; --sun: #f5c96a; --coral: #ff8066; }
+* { box-sizing: border-box; }
+html { background: var(--ink); color: var(--cream); }
+body { margin: 0; font-family: 'DM Sans', sans-serif; background: radial-gradient(circle at 80% 0%, #263143 0, var(--ink) 42rem); min-height: 100vh; }
+a { color: inherit; text-decoration: none; }
+.site-header { display: flex; gap: 2rem; align-items: center; justify-content: space-between; padding: 1.25rem clamp(1rem, 4vw, 4rem); border-bottom: 1px solid var(--line); }
+.brand { font: 700 1.2rem 'Space Grotesk', sans-serif; letter-spacing: -.04em; white-space: nowrap; }
+.brand span { color: var(--sun); font-size: .7em; margin-left: .15rem; }
+nav { display: flex; gap: 1.2rem; color: var(--muted); font-size: .9rem; }
+nav a:hover, nav a:focus-visible { color: var(--cream); }
+main { max-width: 1180px; margin: 0 auto; padding: clamp(3rem, 8vw, 7rem) clamp(1rem, 4vw, 4rem); }
+h1, h2 { font-family: 'Space Grotesk', sans-serif; letter-spacing: -.06em; line-height: 1; }
+h1 { font-size: clamp(3.2rem, 8vw, 7.5rem); max-width: 880px; margin: 0 0 1.5rem; }
+h2 { font-size: 2rem; }
+p { color: var(--muted); line-height: 1.7; max-width: 65ch; }
+.eyebrow { color: var(--sun); text-transform: uppercase; letter-spacing: .16em; font-size: .75rem; font-weight: 700; }
+.button { display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; padding: .9rem 1.25rem; background: var(--sun); color: var(--ink); font-weight: 700; transition: transform .16s ease-out, filter .16s ease-out; }
+.button:hover, .button:focus-visible { filter: brightness(1.08); transform: translateY(-2px); }
+.button-small { padding: .65rem 1rem; font-size: .85rem; }
+.card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 4rem; }
+.card { background: color-mix(in srgb, var(--panel) 90%, transparent); border: 1px solid var(--line); border-radius: 1.25rem; padding: 1.5rem; }
+.card h3 { margin: .5rem 0; }
+.site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .8rem; padding: 1.5rem clamp(1rem, 4vw, 4rem); }
+@media (max-width: 760px) { .site-header { flex-wrap: wrap; } nav { order: 3; width: 100%; overflow-x: auto; gap: 1rem; } .card-grid { grid-template-columns: 1fr; margin-top: 2.5rem; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
